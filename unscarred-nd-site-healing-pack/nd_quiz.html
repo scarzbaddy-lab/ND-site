@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Could Your Brain Be Wired Differently</title>
+  <style>
+    :root{ --bg:#111111; --panel:#1a1a1a; --ink:#ffffff; --muted:#cfcfcf; --rose:#e4bcbc; --accent:#ddb4b4; }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{ margin:0; background:var(--bg); color:var(--ink); font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; line-height:1.6; }
+    .wrap{ max-width:960px; margin:0 auto; padding:40px 20px 80px; }
+    h1,h2,h3{ font-family:"Playfair Display",Georgia,"Times New Roman",serif; margin:0 0 12px 0; line-height:1.25; color:var(--rose); }
+    h1{ font-size:44px; text-align:center; margin-bottom:8px; }
+    .sub{ color:var(--muted); text-align:center; margin-bottom:32px; font-size:18px; }
+    .panel{ background:var(--panel); border:1px solid #262626; border-radius:14px; padding:24px; margin-bottom:18px; box-shadow:0 8px 24px rgba(0,0,0,0.25); }
+    .q{ display:grid; gap:14px; padding:18px; border:1px solid #2a2a2a; border-radius:12px; margin-bottom:16px; background:#151515; }
+    .q p{ margin:0; font-size:18px; }
+    .choices{ display:flex; gap:18px; flex-wrap:wrap }
+    label.choice{ display:flex; align-items:center; gap:8px; padding:10px 12px; border:1px solid #2e2e2e; border-radius:10px; cursor:pointer; user-select:none; transition:transform .05s ease; }
+    label.choice:active{ transform:scale(.98) }
+    input[type=radio]{ accent-color:var(--rose) }
+    .disclaimer{ color:var(--muted); font-size:14px; text-align:center; margin-top:6px; margin-bottom:26px; }
+    .btn{ display:inline-block; padding:14px 18px; border-radius:12px; background:var(--rose); color:#111111; font-weight:700; text-decoration:none; border:0; cursor:pointer; margin-top:8px; }
+    .btn.secondary{ background:transparent; color:var(--rose); border:1px solid var(--rose); }
+    .center{text-align:center}
+    .hidden{display:none}
+    .result{ padding:28px; border-radius:14px; background:#141414; border:1px solid #262626; }
+    .cta-row{ display:flex; flex-wrap:wrap; gap:12px; margin-top:16px }
+    .cta-row a{ flex:0 0 auto }
+    .muted{ color:var(--muted) }
+    footer{ margin-top:48px; text-align:center; color:var(--muted); font-size:14px }
+    .brand{ letter-spacing:.18em; font-weight:700; color:#e9d7d7 }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Could Your Brain Be Wired Differently</h1>
+    <p class="sub">Self reflection quiz to help you understand if neurodivergence may shape your patterns</p>
+    <p class="disclaimer">This quiz is for self awareness only. It does not replace a formal diagnosis.</p>
+
+    <form id="quiz" class="panel" novalidate>
+      <div class="q">
+  <p>1. Do you often feel overwhelmed by loud sounds bright lights or certain textures</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q1" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q1" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q1" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>2. Do you find it hard to switch tasks even when you want to move on</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q2" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q2" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q2" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>3. Do you need long recovery time after social interaction</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q3" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q3" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q3" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>4. Do you ever feel like you are acting or masking to appear normal in public</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q4" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q4" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q4" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>5. Do you experience strong emotional reactions that feel almost physical</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q5" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q5" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q5" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>6. Do you find social rules confusing or draining</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q6" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q6" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q6" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>7. Do you hyper focus on interests or tasks to the point that time disappears</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q7" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q7" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q7" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>8. Do you lose track of time or struggle with deadlines even when motivated</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q8" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q8" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q8" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>9. Do you often rehearse conversations in your head before speaking</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q9" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q9" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q9" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>10. Do you get physically agitated when routines are disrupted</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q10" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q10" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q10" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>11. Do you struggle with short term memory for simple tasks like keys or appointments</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q11" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q11" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q11" value="1"> Rarely</label>
+  </div>
+</div>
+<div class="q">
+  <p>12. Do you feel like traditional advice for calming down rarely works for you</p>
+  <div class="choices">
+    <label class="choice"><input type="radio" name="q12" value="3" required> Often</label>
+    <label class="choice"><input type="radio" name="q12" value="2"> Sometimes</label>
+    <label class="choice"><input type="radio" name="q12" value="1"> Rarely</label>
+  </div>
+</div>
+      <div class="center"><button class="btn" type="submit">See my results</button></div>
+    </form>
+
+    <section id="results" class="hidden">
+      <div id="low" class="result hidden">
+        <h2>Your brain may not show strong ND markers</h2>
+        <p>You can likely use traditional trauma and attachment tools effectively. If you still feel stuck nervous system resets and sensory grounding may be useful.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://yourstore.com/mirror-blueprint" target="_blank" rel="noopener">Get the Mirror Blueprint for 9.99</a>
+          <a class="btn" href="https://calendly.com/unscarredmirror/new-meeting-1" target="_blank" rel="noopener">Book a 30 minute clarity session</a>
+          <a class="btn secondary" href="mailto:unscarredmirror@outlook.com?subject=ND%20Healing%20Session%20Booking&body=Hi%2C%20I%27d%20like%20to%20book%20a%20session.%20My%20time%20zone%20is%20_____.%20Preferred%20times%20are%20_____.%20Notes%3A%20_____.">Or email to book</a>
+        </div>
+      </div>
+
+      <div id="mid" class="result hidden">
+        <h2>Your brain may need ND aware healing for best results</h2>
+        <p>Standard advice may only get you halfway because executive function and sensory overload can complicate progress. Your healing tools should fit your wiring.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://yourstore.com/nd-blueprint" target="_blank" rel="noopener">Download the ND Friendly Healing Blueprint for 14.99</a>
+        </div>
+      </div>
+
+      <div id="high" class="result hidden">
+        <h2>Your brain processes differently and that is not a flaw</h2>
+        <p>The key to breaking cycles is not forcing yourself into neurotypical strategies. Use custom regulation pacing and sensory based methods that fit your nervous system.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://yourstore.com/nd-pack" target="_blank" rel="noopener">Get the ND Healing Pack for 39</a>
+          <a class="btn" href="https://calendly.com/unscarredmirror/new-meeting-1" target="_blank" rel="noopener">Book a private ND aware session</a>
+          <a class="btn secondary" href="mailto:unscarredmirror@outlook.com?subject=ND%20Healing%20Session%20Booking&body=Hi%2C%20I%27d%20like%20to%20book%20a%20session.%20My%20time%20zone%20is%20_____.%20Preferred%20times%20are%20_____.%20Notes%3A%20_____.">Or email to book</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <p class="muted">Your score <span id="scoreNum"></span>. Range guide 12 to 20 low 21 to 28 moderate 29 to 36 strong.</p>
+        <a class="btn secondary" href="" id="retake">Retake the quiz</a>
+      </div>
+    </section>
+
+    <footer><span class="brand">UNSCARRED</span></footer>
+  </div>
+
+  <script>
+    const form = document.getElementById('quiz');
+    const resultsWrap = document.getElementById('results');
+    const low = document.getElementById('low');
+    const mid = document.getElementById('mid');
+    const high = document.getElementById('high');
+    const scoreNum = document.getElementById('scoreNum');
+    const retake = document.getElementById('retake');
+
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      let score = 0;
+      for(let i=1;i<=12;i++){
+        const picked = form.querySelector('input[name="q'+i+'"]:checked');
+        if(!picked){ alert('Please answer all questions'); return; }
+        score += parseInt(picked.value, 10);
+      }
+      form.classList.add('hidden');
+      resultsWrap.classList.remove('hidden');
+      scoreNum.textContent = score.toString();
+
+      low.classList.add('hidden'); mid.classList.add('hidden'); high.classList.add('hidden');
+      if(score <= 20){ low.classList.remove('hidden'); }
+      else if(score <= 28){ mid.classList.remove('hidden'); }
+      else { high.classList.remove('hidden'); }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    retake.addEventListener('click', function(e){
+      e.preventDefault();
+      const checked = form.querySelectorAll('input[type="radio"]:checked');
+      checked.forEach(el => el.checked = false);
+      resultsWrap.classList.add('hidden');
+      form.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

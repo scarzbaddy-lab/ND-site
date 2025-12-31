@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ND Healing Pack</title>
+  <style>
+    :root{--bg:#111111;--panel:#1a1a1a;--ink:#ffffff;--muted:#cfcfcf;--rose:#e4bcbc;}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.75}
+    .wrap{max-width:960px;margin:0 auto;padding:48px 20px}
+    h1,h2{font-family:"Playfair Display",Georgia,"Times New Roman",serif;color:var(--rose);margin:0 0 12px 0;line-height:1.25}
+    .panel{background:var(--panel);border:1px solid #262626;border-radius:16px;padding:24px;margin:14px 0}
+    .grid{display:grid;gap:16px}
+    @media(min-width:860px){.grid{grid-template-columns:2fr 1fr}}
+    .btn{display:inline-block;padding:14px 18px;border-radius:12px;background:#e4bcbc;color:#111;text-decoration:none;font-weight:800}
+    .btn.secondary{background:transparent;border:1px solid #e4bcbc;color:#e4bcbc}
+    ul{margin:0 0 0 18px} li{margin:6px 0}
+    .price{font-size:40px;font-weight:800;color:#e4bcbc}
+    .muted{color:#cfcfcf}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>ND Healing Pack</h1>
+    <p class="muted">Everything in the Blueprint plus a guided thirty day challenge and a private session discount so you can implement for real.</p>
+
+    <div class="grid">
+      <div class="panel">
+        <h2>What is included</h2>
+        <ul>
+          <li>ND Friendly Healing Blueprint PDF</li>
+          <li>Thirty day ND Healing Challenge worksheet pack PDF</li>
+          <li>Sensory plan builder and regulation menu</li>
+          <li>Attachment repair prompts and communication scripts</li>
+          <li>Private session discount code</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <div class="price">39</div>
+        <p class="muted">Instant digital download</p>
+        <a class="btn" href="https://buy.stripe.com/REPLACE_WITH_YOUR_STRIPE_PACK_LINK" target="_blank" rel="noopener">Buy the Healing Pack</a>
+        <div style="height:8px"></div>
+        <a class="btn secondary" href="https://www.paypal.com/paypalme/REPLACE_PACK" target="_blank" rel="noopener">Pay with PayPal</a>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Need help implementing</h2>
+      <p class="muted">Book a private ND aware session. We map your loop and tailor the challenge to your life.</p>
+      <div style="display:flex; gap:10px; flex-wrap:wrap">
+        <a class="btn" href="https://calendly.com/unscarredmirror/new-meeting-1" target="_blank" rel="noopener">Book a session</a>
+        <a class="btn secondary" href="mailto:unscarredmirror@outlook.com?subject=ND%20Healing%20Session%20Booking&body=Hi%2C%20I%27d%20like%20to%20book%20a%20session.%20My%20time%20zone%20is%20_____.%20Preferred%20times%20are%20_____.%20Notes%3A%20_____.">Or email to book</a>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Already bought the Blueprint</h2>
+      <p class="muted">Upgrade to the full Pack. Your purchase price for the Blueprint can be applied with code UPGRADE10 at checkout.</p>
+    </div>
+
+    <p><a class="btn secondary" href="/buy">Back to Checkout</a></p>
+  </div>
+</body>
+</html>
